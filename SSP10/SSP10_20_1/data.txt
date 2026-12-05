@@ -1,0 +1,2 @@
+This file is read by ex20-01.php.
+It has a few lines so nl2br has something to do.
