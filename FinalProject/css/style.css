@@ -1,0 +1,187 @@
+/* ============================================================
+   CS2623 Final Project - style.css
+   Author: Johnston, Kaden
+   same colors and fonts as my SSP01 main.css
+   ============================================================ */
+
+body {
+    background-color: #FFFFFF;
+    color: #1F2937;
+    font: 0.95em "Arial Narrow", Arial, sans-serif;
+    margin: 0;
+}
+
+header {
+    background-color: #F1F3F5;
+    color: #142B55;
+    padding: 1em;
+}
+
+header h1 {
+    font: 1.98em "Arial Narrow", Arial, sans-serif;
+    margin: 0;
+}
+
+#top-nav {
+    border-bottom: 1px solid #E3E8EF;
+    padding: 0.5em 1em;
+}
+
+#top-nav a {
+    background-color: #F1F3F5;
+    color: #142B55;
+    display: inline-block;
+    margin: 0.2em;
+    padding: 0.4em 0.8em;
+    text-decoration: none;
+}
+
+#top-nav a:hover {
+    background-color: #E3E8EF;
+}
+
+main {
+    max-width: 960px;
+    padding: 1em;
+}
+
+h2 {
+    color: #142B55;
+}
+
+footer {
+    background-color: #EEF1F5;
+    padding: 1em;
+}
+
+a:link,
+a:visited {
+    color: #1D3F73;
+}
+
+a:active {
+    color: #142B55;
+}
+
+/* forms */
+
+.box {
+    background-color: #F8F9FB;
+    border: 1px solid #E3E8EF;
+    max-width: 480px;
+    padding: 0.5em 1em;
+}
+
+label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 0.2em;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="date"],
+select,
+textarea {
+    border: 1px solid #C9D1DC;
+    box-sizing: border-box;
+    font: inherit;
+    padding: 0.4em;
+    width: 100%;
+}
+
+button {
+    background-color: #1D3F73;
+    border: none;
+    color: #FFFFFF;
+    cursor: pointer;
+    font: inherit;
+    padding: 0.5em 1.2em;
+}
+
+button:hover {
+    background-color: #142B55;
+}
+
+button.danger {
+    background-color: #B42318;
+}
+
+.error {
+    color: #B42318;
+    display: block;
+    font-weight: bold;
+}
+
+/* dashboard filters */
+
+.filters {
+    background-color: #F8F9FB;
+    border: 1px solid #E3E8EF;
+    margin-bottom: 1em;
+    padding: 0.6em 1em;
+}
+
+.filters label {
+    display: inline-block;
+    margin-right: 0.8em;
+}
+
+.filters select,
+.filters input[type="text"] {
+    width: auto;
+}
+
+/* task table */
+
+.tasks {
+    border-collapse: collapse;
+    width: 100%;
+}
+
+.tasks th,
+.tasks td {
+    border-bottom: 1px solid #E3E8EF;
+    padding: 0.5em;
+    text-align: left;
+    vertical-align: top;
+}
+
+.tasks th {
+    background-color: #F1F3F5;
+    color: #142B55;
+}
+
+.tasks tr.overdue td {
+    background-color: #FDECEA;
+}
+
+.tasks tr.overdue small {
+    color: #B42318;
+    font-weight: bold;
+}
+
+.actions a {
+    margin-right: 0.5em;
+}
+
+/* priority badges */
+
+.badge {
+    color: #FFFFFF;
+    font-size: 0.8em;
+    padding: 0.15em 0.5em;
+}
+
+.p-high {
+    background-color: #B42318;
+}
+
+.p-medium {
+    background-color: #B54708;
+}
+
+.p-low {
+    background-color: #6B7280;
+}
